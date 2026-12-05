@@ -1,0 +1,38 @@
+# Local environment files
+.env
+.env.*
+*.env
+.envrc
+.direnv/
+
+# Credentials and private keys
+secrets/
+credentials/
+credentials.json
+credentials-*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.npmrc
+.netrc
+_netrc
+
+# Local tools, dependencies, and generated output
+.vscode/
+.idea/
+.venv/
+node_modules/
+__pycache__/
+build/
+dist/
+coverage/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
